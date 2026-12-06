@@ -1,0 +1,12 @@
+accession,protein,class,length,mean_plddt,frac_disordered_pred,frac_very_low,frac_low_(50-70),frac_confident_(70-90),frac_very_high,frac_QNSGY,frac_G,n_pae_domains,n_annotated_disordered_res,n_annotated_structured_res
+P35637,FUS,prion-like RBP,526,53.6,0.7,0.681,0.087,0.144,0.087,0.631,0.289,2,404,104
+Q13148,TDP-43,prion-like RBP,414,65.17,0.316,0.377,0.099,0.514,0.01,0.377,0.133,3,74,157
+P09651,hnRNPA1,prion-like RBP,372,67.53,0.457,0.47,0.043,0.073,0.414,0.503,0.25,1,88,161
+Q01844,EWSR1,prion-like RBP,656,50.41,0.707,0.709,0.11,0.157,0.024,0.468,0.2,3,385,108
+Q92804,TAF15,prion-like RBP,592,50.12,0.755,0.752,0.047,0.145,0.056,0.606,0.296,2,470,99
+Q13283,G3BP1,condensate scaffold,466,66.8,0.438,0.427,0.124,0.172,0.277,0.27,0.084,3,215,196
+P09874,PARP1,PAR enzyme,1014,82.38,0.067,0.11,0.061,0.333,0.495,0.254,0.07,9,45,829
+P37840,alpha-synuclein,intrinsically disordered,140,75.18,0.0,0.129,0.243,0.336,0.293,0.25,0.129,0,41,0
+P04637,p53,mixed order/disorder,393,75.05,0.265,0.298,0.104,0.071,0.527,0.252,0.059,3,123,180
+P42212,GFP,folded control,238,96.64,0.0,0.0,0.013,0.055,0.933,0.273,0.092,1,0,0
+P61626,lysozyme,folded control,148,94.07,0.0,0.014,0.088,0.02,0.878,0.291,0.088,1,0,130

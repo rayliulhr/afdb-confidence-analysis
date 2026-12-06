@@ -1,0 +1,55 @@
+{
+ "accession": "P09651",
+ "gene": "HNRNPA1",
+ "length": 372,
+ "features": [
+  {
+   "type": "Domain",
+   "start": 14,
+   "end": 97,
+   "description": "RRM 1"
+  },
+  {
+   "type": "Domain",
+   "start": 105,
+   "end": 184,
+   "description": "RRM 2"
+  },
+  {
+   "type": "Region",
+   "start": 4,
+   "end": 94,
+   "description": "Globular A domain"
+  },
+  {
+   "type": "Region",
+   "start": 95,
+   "end": 185,
+   "description": "Globular B domain"
+  },
+  {
+   "type": "Region",
+   "start": 182,
+   "end": 216,
+   "description": "Disordered"
+  },
+  {
+   "type": "Region",
+   "start": 218,
+   "end": 240,
+   "description": "RNA-binding RGG-box"
+  },
+  {
+   "type": "Region",
+   "start": 317,
+   "end": 372,
+   "description": "Disordered"
+  },
+  {
+   "type": "Region",
+   "start": 320,
+   "end": 357,
+   "description": "Nuclear targeting sequence (M9)"
+  }
+ ]
+}

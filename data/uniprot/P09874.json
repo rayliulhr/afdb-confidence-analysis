@@ -1,0 +1,85 @@
+{
+ "accession": "P09874",
+ "gene": "PARP1",
+ "length": 1014,
+ "features": [
+  {
+   "type": "Domain",
+   "start": 225,
+   "end": 359,
+   "description": "PADR1 zinc-binding"
+  },
+  {
+   "type": "Domain",
+   "start": 385,
+   "end": 476,
+   "description": "BRCT"
+  },
+  {
+   "type": "Domain",
+   "start": 542,
+   "end": 638,
+   "description": "WGR"
+  },
+  {
+   "type": "Domain",
+   "start": 662,
+   "end": 779,
+   "description": "PARP alpha-helical"
+  },
+  {
+   "type": "Domain",
+   "start": 788,
+   "end": 1014,
+   "description": "PARP catalytic"
+  },
+  {
+   "type": "Zinc finger",
+   "start": 9,
+   "end": 93,
+   "description": "PARP-type 1"
+  },
+  {
+   "type": "Zinc finger",
+   "start": 113,
+   "end": 203,
+   "description": "PARP-type 2"
+  },
+  {
+   "type": "Region",
+   "start": 198,
+   "end": 233,
+   "description": "Disordered"
+  },
+  {
+   "type": "Region",
+   "start": 290,
+   "end": 332,
+   "description": "Zinc ribbon"
+  },
+  {
+   "type": "Region",
+   "start": 361,
+   "end": 385,
+   "description": "Disordered"
+  },
+  {
+   "type": "Region",
+   "start": 373,
+   "end": 524,
+   "description": "Automodification domain"
+  },
+  {
+   "type": "Motif",
+   "start": 207,
+   "end": 209,
+   "description": "Nuclear localization signal"
+  },
+  {
+   "type": "Motif",
+   "start": 221,
+   "end": 226,
+   "description": "Nuclear localization signal"
+  }
+ ]
+}

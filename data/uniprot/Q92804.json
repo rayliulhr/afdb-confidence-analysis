@@ -1,0 +1,169 @@
+{
+ "accession": "Q92804",
+ "gene": "TAF15",
+ "length": 592,
+ "features": [
+  {
+   "type": "Domain",
+   "start": 234,
+   "end": 320,
+   "description": "RRM"
+  },
+  {
+   "type": "Repeat",
+   "start": 407,
+   "end": 413,
+   "description": "1"
+  },
+  {
+   "type": "Repeat",
+   "start": 414,
+   "end": 420,
+   "description": "2"
+  },
+  {
+   "type": "Repeat",
+   "start": 421,
+   "end": 429,
+   "description": "3"
+  },
+  {
+   "type": "Repeat",
+   "start": 430,
+   "end": 439,
+   "description": "4"
+  },
+  {
+   "type": "Repeat",
+   "start": 440,
+   "end": 448,
+   "description": "5"
+  },
+  {
+   "type": "Repeat",
+   "start": 449,
+   "end": 457,
+   "description": "6"
+  },
+  {
+   "type": "Repeat",
+   "start": 458,
+   "end": 465,
+   "description": "7"
+  },
+  {
+   "type": "Repeat",
+   "start": 466,
+   "end": 473,
+   "description": "8"
+  },
+  {
+   "type": "Repeat",
+   "start": 474,
+   "end": 481,
+   "description": "9"
+  },
+  {
+   "type": "Repeat",
+   "start": 482,
+   "end": 488,
+   "description": "10"
+  },
+  {
+   "type": "Repeat",
+   "start": 489,
+   "end": 496,
+   "description": "11"
+  },
+  {
+   "type": "Repeat",
+   "start": 497,
+   "end": 503,
+   "description": "12"
+  },
+  {
+   "type": "Repeat",
+   "start": 504,
+   "end": 510,
+   "description": "13"
+  },
+  {
+   "type": "Repeat",
+   "start": 511,
+   "end": 517,
+   "description": "14"
+  },
+  {
+   "type": "Repeat",
+   "start": 518,
+   "end": 524,
+   "description": "15"
+  },
+  {
+   "type": "Repeat",
+   "start": 525,
+   "end": 533,
+   "description": "16"
+  },
+  {
+   "type": "Repeat",
+   "start": 534,
+   "end": 543,
+   "description": "17"
+  },
+  {
+   "type": "Repeat",
+   "start": 544,
+   "end": 551,
+   "description": "18"
+  },
+  {
+   "type": "Repeat",
+   "start": 552,
+   "end": 560,
+   "description": "19"
+  },
+  {
+   "type": "Repeat",
+   "start": 561,
+   "end": 568,
+   "description": "20"
+  },
+  {
+   "type": "Repeat",
+   "start": 569,
+   "end": 575,
+   "description": "21"
+  },
+  {
+   "type": "Zinc finger",
+   "start": 354,
+   "end": 385,
+   "description": "RanBP2-type"
+  },
+  {
+   "type": "Region",
+   "start": 1,
+   "end": 237,
+   "description": "Disordered"
+  },
+  {
+   "type": "Region",
+   "start": 324,
+   "end": 356,
+   "description": "Disordered"
+  },
+  {
+   "type": "Region",
+   "start": 373,
+   "end": 592,
+   "description": "Disordered"
+  },
+  {
+   "type": "Region",
+   "start": 407,
+   "end": 575,
+   "description": "21 X approximate tandem repeats of D-R-[S,G](0,3)-G-G-Y-G-G"
+  }
+ ]
+}

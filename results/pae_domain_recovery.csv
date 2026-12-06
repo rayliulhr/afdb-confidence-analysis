@@ -1,0 +1,10 @@
+protein,annotated_structured_res,recall,precision_vs_annot
+FUS,104,0.99,0.858
+TDP-43,157,0.917,0.655
+hnRNPA1,161,1.0,0.931
+EWSR1,108,0.898,0.907
+TAF15,99,0.99,0.824
+G3BP1,196,0.98,0.919
+PARP1,829,0.92,0.968
+p53,180,0.956,0.778
+lysozyme,130,0.992,1.0

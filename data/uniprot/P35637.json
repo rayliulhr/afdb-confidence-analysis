@@ -1,0 +1,37 @@
+{
+ "accession": "P35637",
+ "gene": "FUS",
+ "length": 526,
+ "features": [
+  {
+   "type": "Domain",
+   "start": 285,
+   "end": 371,
+   "description": "RRM"
+  },
+  {
+   "type": "Zinc finger",
+   "start": 422,
+   "end": 453,
+   "description": "RanBP2-type"
+  },
+  {
+   "type": "Region",
+   "start": 1,
+   "end": 286,
+   "description": "Disordered"
+  },
+  {
+   "type": "Region",
+   "start": 375,
+   "end": 424,
+   "description": "Disordered"
+  },
+  {
+   "type": "Region",
+   "start": 444,
+   "end": 526,
+   "description": "Disordered"
+  }
+ ]
+}

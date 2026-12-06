@@ -1,0 +1,24 @@
+{
+ "auroc_lowplddt_vs_uniprot_disorder": 0.996,
+ "auroc_leave_one_protein_out_range": [
+  0.995,
+  0.997
+ ],
+ "auroc_per_protein_median": 0.999,
+ "n_annotated_disordered_res": 1845,
+ "n_annotated_structured_res": 1964,
+ "plddt_lt50_sensitivity": 0.852,
+ "plddt_ge50_specificity": 0.995,
+ "segmenter_sensitivity": 0.843,
+ "segmenter_specificity": 1.0,
+ "spearman_plddt_vs_entropy25": [
+  0.713,
+  0.0
+ ],
+ "spearman_plddt_vs_qnsgy41": [
+  -0.543,
+  0.0
+ ],
+ "pae_domain_recall_mean": 0.96,
+ "pae_domain_precision_mean": 0.871
+}

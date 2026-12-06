@@ -1,0 +1,13 @@
+{
+ "accession": "P61626",
+ "gene": "LYZ",
+ "length": 148,
+ "features": [
+  {
+   "type": "Domain",
+   "start": 19,
+   "end": 148,
+   "description": "C-type lysozyme"
+  }
+ ]
+}

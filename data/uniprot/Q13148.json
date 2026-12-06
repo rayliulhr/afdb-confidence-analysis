@@ -1,0 +1,49 @@
+{
+ "accession": "Q13148",
+ "gene": "TARDBP",
+ "length": 414,
+ "features": [
+  {
+   "type": "Domain",
+   "start": 104,
+   "end": 200,
+   "description": "RRM 1"
+  },
+  {
+   "type": "Domain",
+   "start": 191,
+   "end": 262,
+   "description": "RRM 2"
+  },
+  {
+   "type": "Region",
+   "start": 216,
+   "end": 414,
+   "description": "Interaction with UBQLN2"
+  },
+  {
+   "type": "Region",
+   "start": 261,
+   "end": 303,
+   "description": "Disordered"
+  },
+  {
+   "type": "Region",
+   "start": 341,
+   "end": 373,
+   "description": "Disordered"
+  },
+  {
+   "type": "Motif",
+   "start": 82,
+   "end": 98,
+   "description": "Nuclear localization signal"
+  },
+  {
+   "type": "Motif",
+   "start": 239,
+   "end": 250,
+   "description": "Nuclear export signal"
+  }
+ ]
+}

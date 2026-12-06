@@ -1,0 +1,163 @@
+{
+ "accession": "P04637",
+ "gene": "TP53",
+ "length": 393,
+ "features": [
+  {
+   "type": "DNA binding",
+   "start": 102,
+   "end": 292,
+   "description": ""
+  },
+  {
+   "type": "Region",
+   "start": 1,
+   "end": 320,
+   "description": "Interaction with CCAR2"
+  },
+  {
+   "type": "Region",
+   "start": 1,
+   "end": 83,
+   "description": "Interaction with HRMT1L2"
+  },
+  {
+   "type": "Region",
+   "start": 1,
+   "end": 44,
+   "description": "Transcription activation (acidic)"
+  },
+  {
+   "type": "Region",
+   "start": 50,
+   "end": 96,
+   "description": "Disordered"
+  },
+  {
+   "type": "Region",
+   "start": 66,
+   "end": 110,
+   "description": "Interaction with WWOX"
+  },
+  {
+   "type": "Region",
+   "start": 100,
+   "end": 370,
+   "description": "Interaction with HIPK1"
+  },
+  {
+   "type": "Region",
+   "start": 100,
+   "end": 300,
+   "description": "Required for interaction with ZNF385A"
+  },
+  {
+   "type": "Region",
+   "start": 113,
+   "end": 236,
+   "description": "Required for interaction with FBXO42"
+  },
+  {
+   "type": "Region",
+   "start": 116,
+   "end": 292,
+   "description": "Interaction with AXIN1"
+  },
+  {
+   "type": "Region",
+   "start": 241,
+   "end": 248,
+   "description": "Interaction with the 53BP2 SH3 domain"
+  },
+  {
+   "type": "Region",
+   "start": 256,
+   "end": 294,
+   "description": "Interaction with E4F1"
+  },
+  {
+   "type": "Region",
+   "start": 273,
+   "end": 280,
+   "description": "Interaction with DNA"
+  },
+  {
+   "type": "Region",
+   "start": 282,
+   "end": 325,
+   "description": "Disordered"
+  },
+  {
+   "type": "Region",
+   "start": 300,
+   "end": 393,
+   "description": "Interaction with CARM1"
+  },
+  {
+   "type": "Region",
+   "start": 319,
+   "end": 360,
+   "description": "Interaction with HIPK2"
+  },
+  {
+   "type": "Region",
+   "start": 325,
+   "end": 356,
+   "description": "Oligomerization"
+  },
+  {
+   "type": "Region",
+   "start": 351,
+   "end": 393,
+   "description": "Disordered"
+  },
+  {
+   "type": "Region",
+   "start": 359,
+   "end": 363,
+   "description": "Interaction with USP7"
+  },
+  {
+   "type": "Region",
+   "start": 368,
+   "end": 387,
+   "description": "Basic (repression of DNA-binding)"
+  },
+  {
+   "type": "Region",
+   "start": 374,
+   "end": 393,
+   "description": "Interaction with MORN3"
+  },
+  {
+   "type": "Motif",
+   "start": 17,
+   "end": 25,
+   "description": "TADI"
+  },
+  {
+   "type": "Motif",
+   "start": 48,
+   "end": 56,
+   "description": "TADII"
+  },
+  {
+   "type": "Motif",
+   "start": 305,
+   "end": 321,
+   "description": "Bipartite nuclear localization signal"
+  },
+  {
+   "type": "Motif",
+   "start": 339,
+   "end": 350,
+   "description": "Nuclear export signal"
+  },
+  {
+   "type": "Motif",
+   "start": 370,
+   "end": 372,
+   "description": "[KR]-[STA]-K motif"
+  }
+ ]
+}

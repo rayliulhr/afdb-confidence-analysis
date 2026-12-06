@@ -1,0 +1,49 @@
+{
+ "accession": "P37840",
+ "gene": "SNCA",
+ "length": 140,
+ "features": [
+  {
+   "type": "Repeat",
+   "start": 20,
+   "end": 30,
+   "description": "1"
+  },
+  {
+   "type": "Repeat",
+   "start": 31,
+   "end": 41,
+   "description": "2"
+  },
+  {
+   "type": "Repeat",
+   "start": 42,
+   "end": 56,
+   "description": "3; approximate"
+  },
+  {
+   "type": "Repeat",
+   "start": 57,
+   "end": 67,
+   "description": "4"
+  },
+  {
+   "type": "Region",
+   "start": 20,
+   "end": 67,
+   "description": "4 X 11 AA tandem repeats of [EGS]-K-T-K-[EQ]-[GQ]-V-X(4)"
+  },
+  {
+   "type": "Region",
+   "start": 100,
+   "end": 140,
+   "description": "Disordered"
+  },
+  {
+   "type": "Region",
+   "start": 111,
+   "end": 140,
+   "description": "Interaction with SERF1A"
+  }
+ ]
+}

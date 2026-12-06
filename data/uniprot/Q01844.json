@@ -1,0 +1,247 @@
+{
+ "accession": "Q01844",
+ "gene": "EWSR1",
+ "length": 656,
+ "features": [
+  {
+   "type": "Repeat",
+   "start": 8,
+   "end": 16,
+   "description": "1"
+  },
+  {
+   "type": "Repeat",
+   "start": 17,
+   "end": 27,
+   "description": "2"
+  },
+  {
+   "type": "Repeat",
+   "start": 28,
+   "end": 34,
+   "description": "3"
+  },
+  {
+   "type": "Repeat",
+   "start": 35,
+   "end": 42,
+   "description": "4"
+  },
+  {
+   "type": "Repeat",
+   "start": 43,
+   "end": 50,
+   "description": "5"
+  },
+  {
+   "type": "Repeat",
+   "start": 51,
+   "end": 59,
+   "description": "6"
+  },
+  {
+   "type": "Repeat",
+   "start": 60,
+   "end": 68,
+   "description": "7"
+  },
+  {
+   "type": "Repeat",
+   "start": 69,
+   "end": 75,
+   "description": "8"
+  },
+  {
+   "type": "Repeat",
+   "start": 76,
+   "end": 84,
+   "description": "9"
+  },
+  {
+   "type": "Repeat",
+   "start": 85,
+   "end": 91,
+   "description": "10"
+  },
+  {
+   "type": "Repeat",
+   "start": 92,
+   "end": 110,
+   "description": "11"
+  },
+  {
+   "type": "Repeat",
+   "start": 111,
+   "end": 116,
+   "description": "12"
+  },
+  {
+   "type": "Repeat",
+   "start": 117,
+   "end": 125,
+   "description": "13"
+  },
+  {
+   "type": "Repeat",
+   "start": 126,
+   "end": 156,
+   "description": "14"
+  },
+  {
+   "type": "Repeat",
+   "start": 157,
+   "end": 163,
+   "description": "15"
+  },
+  {
+   "type": "Repeat",
+   "start": 164,
+   "end": 170,
+   "description": "16"
+  },
+  {
+   "type": "Repeat",
+   "start": 171,
+   "end": 177,
+   "description": "17"
+  },
+  {
+   "type": "Repeat",
+   "start": 178,
+   "end": 188,
+   "description": "18"
+  },
+  {
+   "type": "Repeat",
+   "start": 189,
+   "end": 193,
+   "description": "19"
+  },
+  {
+   "type": "Repeat",
+   "start": 194,
+   "end": 201,
+   "description": "20"
+  },
+  {
+   "type": "Repeat",
+   "start": 202,
+   "end": 206,
+   "description": "21"
+  },
+  {
+   "type": "Repeat",
+   "start": 207,
+   "end": 212,
+   "description": "22"
+  },
+  {
+   "type": "Repeat",
+   "start": 213,
+   "end": 218,
+   "description": "23"
+  },
+  {
+   "type": "Repeat",
+   "start": 219,
+   "end": 224,
+   "description": "24"
+  },
+  {
+   "type": "Repeat",
+   "start": 225,
+   "end": 230,
+   "description": "25"
+  },
+  {
+   "type": "Repeat",
+   "start": 231,
+   "end": 238,
+   "description": "26"
+  },
+  {
+   "type": "Repeat",
+   "start": 239,
+   "end": 245,
+   "description": "27"
+  },
+  {
+   "type": "Repeat",
+   "start": 246,
+   "end": 252,
+   "description": "28"
+  },
+  {
+   "type": "Repeat",
+   "start": 253,
+   "end": 259,
+   "description": "29"
+  },
+  {
+   "type": "Domain",
+   "start": 256,
+   "end": 285,
+   "description": "IQ"
+  },
+  {
+   "type": "Repeat",
+   "start": 260,
+   "end": 276,
+   "description": "30"
+  },
+  {
+   "type": "Repeat",
+   "start": 277,
+   "end": 285,
+   "description": "31"
+  },
+  {
+   "type": "Domain",
+   "start": 361,
+   "end": 447,
+   "description": "RRM"
+  },
+  {
+   "type": "Zinc finger",
+   "start": 518,
+   "end": 549,
+   "description": "RanBP2-type"
+  },
+  {
+   "type": "Region",
+   "start": 1,
+   "end": 285,
+   "description": "EAD (Gln/Pro/Thr-rich)"
+  },
+  {
+   "type": "Region",
+   "start": 8,
+   "end": 285,
+   "description": "31 X approximate tandem repeats"
+  },
+  {
+   "type": "Region",
+   "start": 123,
+   "end": 360,
+   "description": "Disordered"
+  },
+  {
+   "type": "Region",
+   "start": 448,
+   "end": 525,
+   "description": "Disordered"
+  },
+  {
+   "type": "Region",
+   "start": 547,
+   "end": 656,
+   "description": "Disordered"
+  },
+  {
+   "type": "Motif",
+   "start": 639,
+   "end": 656,
+   "description": "Nuclear localization signal"
+  }
+ ]
+}
