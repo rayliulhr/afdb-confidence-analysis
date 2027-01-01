@@ -1,6 +1,6 @@
 # afconf: analysing AlphaFold confidence (pLDDT and PAE) for disorder, domains and interfaces
 
-**[Try the interactive demo on Hugging Face](https://huggingface.co/spaces/rayliulhr/protein-evidence?project=afdb-confidence-analysis).** Change the mix of ordered and disordered positions and see how many predictions are false positives.
+**[Try the interactive demo on Hugging Face](https://huggingface.co/spaces/rayliulhr/protein-evidence?project=afdb-confidence-analysis).** Change the mix of ordered and disordered positions and see how many predictions are false positives. [Project entry on my website](https://hongruiliu.org/code.html#project-afdb-confidence-analysis)
 
 AlphaFold and co-folding models (AlphaFold-Multimer/3, Boltz, Chai) report two confidence outputs that are as informative as the coordinates: **pLDDT** (per-residue local confidence) and **PAE** (predicted aligned error between every residue pair). `afconf` is a small, tested Python library that turns them into quantities a protein scientist can act on:
 
